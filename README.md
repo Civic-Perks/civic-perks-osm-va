@@ -1,6 +1,6 @@
-# VA — OpenStreetMap places and cities
+# Holy See (Vatican City State) — OpenStreetMap places and cities
 
-The named places and the cities of **VA** (VA), cut so
+The named places and the cities of **Holy See (Vatican City State)** (VA), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
